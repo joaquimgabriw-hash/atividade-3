@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #1e293b;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 24px;
+    text-align: center;
+}
+
+header a {
+    color: #93c5fd;
+    text-decoration: none;
+}
+
+header a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.meus-objetivos {
+    background-color: #e0f2fe;
+    text-align: center;
+}
